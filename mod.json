@@ -20,7 +20,8 @@
     "issues": "https://github.com/tinkerglass-org/tinkerglass-mod-screencast/issues"
   },
   "platforms": {
-    "zv902": "1.0.1600"
+    "zv902": "1.0.1600",
+    "zv300": "1.0.900 || 1.0.1500"
   },
   "requires": {
     "network": {

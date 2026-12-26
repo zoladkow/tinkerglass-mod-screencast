@@ -207,8 +207,9 @@ picture (`--source=drone`) needs **Camera View Recording** switched off in DJI's
 then. Off, it gave 360x270 at about 30 fps, 0.7 s after connecting; on, no frame, and the cast ends and says so.
 The setting changes the default liveview there too: on, the 1920x1080 screen with the OSD; off, the drone's picture alone,
 H.264 1440x1080 at 30 fps. For clean video on the N3 that is the better way: full size, where the drone source gets 360x270.
-**Not tested**: other N3 firmware, and `--local` on the Goggles 3. `platforms`
-does not list the N3 yet: that needs a tinkerglass with these values.
+**Not tested**: other N3 firmware, and `--local` on the Goggles 3. `platforms` lists
+the two N3 versions supported by tinkerglass, `01.00.0900` and `01.00.1500`; only
+`01.00.0900` was tested on hardware (`01.00.1500` has passed the static check only).
 
 ## Wire format
 
